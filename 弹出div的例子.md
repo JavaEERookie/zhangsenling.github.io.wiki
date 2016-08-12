@@ -90,7 +90,7 @@ age:<input  type="text"/><p />
 ```java 
  $("#div1").hide(); //先让div隐藏
 
-      $("#username").blur(function(){      
+      $("#username").blur(function(){          //失去焦点事件
        if($("#username").val()=="")return;
        $.ajax({
                  type: "POST",                                                  //提交方式
