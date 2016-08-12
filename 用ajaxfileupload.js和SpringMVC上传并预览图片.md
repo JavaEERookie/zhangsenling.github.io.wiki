@@ -1,9 +1,10 @@
 Welcome to the zhangsenling.github.io wiki!
 
 需要导入ajaxfileupload.js
+```java  
 <script src="${ctx}/pages/pc/static/jquery/ajaxfileupload.js" type="text/javascript"></script>
 
-HTML````
+HTML
    <div id="preview"></div>   
    <input type="file" id="file" name="imgFile" onchange="preview(this)"/><br/>
    <input type="hidden" id="flag" name="flag" value="ajax文件上传"/>
@@ -150,5 +151,5 @@ public class UploadController extends BaseSpringController{
 	    
 }
 
-
+```
 带参数需要修改ajaxfileupload.js
