@@ -39,9 +39,9 @@
    $("#submintBtn").live("click",function(){        
         var depId = $("input:[type='checkbox']:checked").val();
         if(navigator.userAgent.indexOf("Chrome") >0 ){
-             window.opener.winreturn(depId); 
+             window.opener.winreturn(depId);                            //调用父页面方法
         }else{
-             window.parent.dialogArguments.winreturn(depId);
+             window.parent.dialogArguments.winreturn(depId);            //调用父页面方法
         }
         window.close();
       });
